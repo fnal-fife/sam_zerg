@@ -1,0 +1,183 @@
+#------------------
+# apply with 
+#     patch -p1 < prod1_to_prod2.patch
+# to switch from okd-prod1 to okd-prod2 or
+#     patch -p1 -R < prod1_to_prod2.patch
+# to switch back the other way
+#------------------
+diff --git a/overlays/annie/services.yaml b/overlays/annie/services.yaml
+index 894fd3a..ec8c045 100644
+--- a/overlays/annie/services.yaml
++++ b/overlays/annie/services.yaml
+@@ -18,9 +18,9 @@ spec:
+     port: 8484
+     targetPort: 8484
+   # okd-prod1
+-  externalIPs: [ 131.225.218.186 ]
++  # externalIPs: [ 131.225.218.186 ]
+   # okd-prod2
+-  # externalIPs: [ 131.225.218.226 ]
++  externalIPs: [ 131.225.218.226 ]
+ ---
+ apiVersion: v1
+ kind: Service
+diff --git a/overlays/dune/services.yaml b/overlays/dune/services.yaml
+index 451ab57..1f0628f 100644
+--- a/overlays/dune/services.yaml
++++ b/overlays/dune/services.yaml
+@@ -18,9 +18,9 @@ spec:
+     port: 8484
+     targetPort: 8484
+   # okd-prod1
+-  externalIPs: [ 131.225.218.187 ]
++  # externalIPs: [ 131.225.218.187 ]
+   # okd-prod2
+-  # externalIPs: [ 131.225.218.227 ]
++  externalIPs: [ 131.225.218.227 ]
+ ---
+ apiVersion: v1
+ kind: Service
+diff --git a/overlays/gm2/services.yaml b/overlays/gm2/services.yaml
+index 0e4cdef..35f4653 100644
+--- a/overlays/gm2/services.yaml
++++ b/overlays/gm2/services.yaml
+@@ -18,9 +18,9 @@ spec:
+     port: 8484
+     targetPort: 8484
+   # okd-prod1
+-  externalIPs: [ 131.225.218.184 ]
++  # externalIPs: [ 131.225.218.184 ]
+   # okd-prod2
+-  # externalIPs: [ 131.225.218.224 ]
++  externalIPs: [ 131.225.218.224 ]
+ ---
+ apiVersion: v1
+ kind: Service
+diff --git a/overlays/icarus/services.yaml b/overlays/icarus/services.yaml
+index ea87ea6..49f5e57 100644
+--- a/overlays/icarus/services.yaml
++++ b/overlays/icarus/services.yaml
+@@ -18,9 +18,9 @@ spec:
+     port: 8484
+     targetPort: 8484
+   # okd-prod1
+-  externalIPs: [ 131.225.218.188 ]
++  # externalIPs: [ 131.225.218.188 ]
+   # okd-prod2
+-  # externalIPs: [ 131.225.218.228 ]
++  externalIPs: [ 131.225.218.228 ]
+ ---
+ apiVersion: v1
+ kind: Service
+diff --git a/overlays/lariat/services.yaml b/overlays/lariat/services.yaml
+index 7426218..9a19dd0 100644
+--- a/overlays/lariat/services.yaml
++++ b/overlays/lariat/services.yaml
+@@ -18,9 +18,9 @@ spec:
+     port: 8484
+     targetPort: 8484
+   # okd-prod1
+-  externalIPs: [ 131.225.218.195 ]
++  # externalIPs: [ 131.225.218.195 ]
+   # okd-prod2
+-  # externalIPs: [ 131.225.218.235 ]
++  externalIPs: [ 131.225.218.235 ]
+ ---
+ apiVersion: v1
+ kind: Service
+diff --git a/overlays/minerva/services.yaml b/overlays/minerva/services.yaml
+index 8c2b908..d1de5a0 100644
+--- a/overlays/minerva/services.yaml
++++ b/overlays/minerva/services.yaml
+@@ -18,9 +18,9 @@ spec:
+     port: 8484
+     targetPort: 8484
+   # okd-prod1
+-  externalIPs: [ 131.225.218.189 ]
++  # externalIPs: [ 131.225.218.189 ]
+   # okd-prod2
+-  # externalIPs: [ 131.225.218.229 ]
++  externalIPs: [ 131.225.218.229 ]
+ ---
+ apiVersion: v1
+ kind: Service
+diff --git a/overlays/minos/services.yaml b/overlays/minos/services.yaml
+index d6bbea6..eef74fa 100644
+--- a/overlays/minos/services.yaml
++++ b/overlays/minos/services.yaml
+@@ -18,9 +18,9 @@ spec:
+     port: 8484
+     targetPort: 8484
+   # okd-prod1
+-  externalIPs: [ 131.225.218.190 ]
++  # externalIPs: [ 131.225.218.190 ]
+   # okd-prod2
+-  # externalIPs: [ 131.225.218.230 ]
++  externalIPs: [ 131.225.218.230 ]
+ ---
+ apiVersion: v1
+ kind: Service
+diff --git a/overlays/mu2e/services.yaml b/overlays/mu2e/services.yaml
+index f4c0132..2d1e4fc 100644
+--- a/overlays/mu2e/services.yaml
++++ b/overlays/mu2e/services.yaml
+@@ -18,9 +18,9 @@ spec:
+     port: 8484
+     targetPort: 8484
+   # okd-prod1
+-  externalIPs: [ 131.225.218.191 ]
++  # externalIPs: [ 131.225.218.191 ]
+   # okd-prod2
+-  # externalIPs: [ 131.225.218.231 ]
++  externalIPs: [ 131.225.218.231 ]
+ ---
+ apiVersion: v1
+ kind: Service
+diff --git a/overlays/nova/services.yaml b/overlays/nova/services.yaml
+index 0965352..459d29a 100644
+--- a/overlays/nova/services.yaml
++++ b/overlays/nova/services.yaml
+@@ -18,9 +18,9 @@ spec:
+     port: 8484
+     targetPort: 8484
+   # okd-prod1
+-  externalIPs: [ 131.225.218.185 ]
++  # externalIPs: [ 131.225.218.185 ]
+   # okd-prod2
+-  # externalIPs: [ 131.225.218.225 ]
++  externalIPs: [ 131.225.218.225 ]
+ ---
+ apiVersion: v1
+ kind: Service
+diff --git a/overlays/sbn/services.yaml b/overlays/sbn/services.yaml
+index d1b45a5..8a16a3b 100644
+--- a/overlays/sbn/services.yaml
++++ b/overlays/sbn/services.yaml
+@@ -18,9 +18,9 @@ spec:
+     port: 8484
+     targetPort: 8484
+   # okd-prod1
+-  externalIPs: [ 131.225.218.192 ]
++  # externalIPs: [ 131.225.218.192 ]
+   # okd-prod2
+-  # externalIPs: [ 131.225.218.232 ]
++  externalIPs: [ 131.225.218.232 ]
+ ---
+ apiVersion: v1
+ kind: Service
+diff --git a/overlays/uboone/services.yaml b/overlays/uboone/services.yaml
+index 53abb93..132b7aa 100644
+--- a/overlays/uboone/services.yaml
++++ b/overlays/uboone/services.yaml
+@@ -18,9 +18,9 @@ spec:
+     port: 8484
+     targetPort: 8484
+   # okd-prod1
+-  externalIPs: [ 131.225.218.194 ]
++  # externalIPs: [ 131.225.218.194 ]
+   # okd-prod2
+-  # externalIPs: [ 131.225.218.234 ]
++  externalIPs: [ 131.225.218.234 ]
+ ---
+ apiVersion: v1
+ kind: Service
