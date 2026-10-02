@@ -20,7 +20,7 @@ spec:
   # okd-prod1
   externalIPs: [ 131.225.218.186 ]
   # okd-prod2
-  #externalIPs: [ 131.225.218.226 ]
+  # externalIPs: [ 131.225.218.226 ]
 ---
 apiVersion: v1
 kind: Service
