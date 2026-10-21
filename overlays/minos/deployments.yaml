@@ -40,6 +40,13 @@ spec:
         volumeMounts:
         - name: ca-volume
           mountPath: /out/
+        resources:
+          requests:
+            memory: "500Mi"
+            cpu: "100m"
+          limits:
+            memory: "1200Mi"
+            cpu: "1000m"
       containers:
       - name: nginx
         image: imageregistry.fnal.gov/sam-zerg/sam-nginx-server:latest
