@@ -24,7 +24,7 @@ admin_users = ['illingwo','swhite', 'bjwhite', 'lariatpro', 'mengel', 'lariatraw
 station_urls = { '$EXPERIMENT' : 'https://$STATION_CLIENT_URL:8483/sam/$EXPERIMENT/stations/$EXPERIMENT' }
 
 # allow WLCG tokens from these issuers
-token_audience = ['https://wlcg.cern.ch/jwt/v1/any', 'https://samweb.fnal.gov']
+token_audience = ['https://wlcg.cern.ch/jwt/v1/any', 'https://samweb.fnal.gov', 'https://ferry.fnal.gov']
 token_issuers = ["https://test.cilogon.org/lariat", "https://cilogon.org/lariat", "https://cilogon.org/fermilab"]
 
 [database]

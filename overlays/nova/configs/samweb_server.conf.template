@@ -26,7 +26,7 @@ new_dimensions = True
 new_subrun = True
 
 # Allow WLCG tokens from these issuers
-token_audience = ['https://wlcg.cern.ch/jwt/v1/any', 'https://samweb.fnal.gov']
+token_audience = ['https://wlcg.cern.ch/jwt/v1/any', 'https://samweb.fnal.gov', 'https://ferry.fnal.gov']
 token_issuers = ["https://test.cilogon.org/fermilab", "https://cilogon.org/fermilab"]
 
 [defeditor]
