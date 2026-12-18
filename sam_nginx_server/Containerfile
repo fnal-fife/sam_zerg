@@ -1,6 +1,6 @@
 # Dockerfile for the SAM Nginx Server
 
-FROM docker.io/library/nginx:1.25.4
+FROM docker.io/library/nginx:1.30.9
 
 #RUN apt-get update -y && apt-get install -y net-tools
 #COPY mime.types /etc/mime.types
